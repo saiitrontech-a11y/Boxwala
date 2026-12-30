@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Corrugated Boxes & Custom Packaging Products | Boxwala</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .listing-shell { display: grid; grid-template-columns: 270px 1fr; gap: 28px; align-items: start; }
+    .sidebar-panel {
+      position: sticky; top: 96px; background: var(--surface);
+      border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 22px; box-shadow: var(--shadow);
+    }
+    .sidebar-panel h3 { color: var(--blue-dark); font-size: 1rem; margin-bottom: 12px; }
+    .sidebar-cats { display: flex; flex-direction: column; gap: 8px; margin-bottom: 22px; }
+    .sidebar-cats .filter-btn { text-align: left; border-radius: 10px; width: 100%; }
+    .spec-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .spec-tag {
+      font-size: 0.72rem; font-weight: 700; color: var(--blue);
+      background: #eef5fc; border: 1px solid #cfe0f2;
+      padding: 3px 8px; border-radius: 6px;
+    }
+    .listing-meta {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 14px 18px; margin-bottom: 22px;
+    }
+    .listing-meta strong { color: var(--blue-dark); }
+    .product-card.listing-row-card { display: flex; flex-direction: column; height: 100%; }
+    .product-body { display: flex; flex-direction: column; flex: 1; }
+    .product-body p { flex: 1; }
+    @media (max-width: 960px) {
+      .listing-shell { grid-template-columns: 1fr; }
+      .sidebar-panel { position: static; }
+    }
+  </style>
+</head>
+<body>
+    <div class="utility-bar">
+        <div class="container utility-inner">
+            <span>PACKAGING THAT BUILDS YOUR BRAND</span>
+            <div class="utility-meta">
+                <a href="mailto:sales@boxwala.co.in">✉ sales@boxwala.co.in</a>
+                <a href="tel:+919158000916">☏ +91 9158000916</a>
+            </div>
+        </div>
+    </div>
+    <header class="navbar boxwaale-nav">
+        <div class="container nav-inner">
+            <!--<a href="index.html" class="brand"><div class="brand-badge">B</div>Box<span>wala</span></a>-->
+            <a href="index.html" class="brand">
+                <img src="images/boxwala-logo.png" alt="Boxwala - Corrugated Box Manufacturer" class="brand-logo" />
+
+            </a>
+            <button class="menu-toggle" aria-label="Menu">☰</button>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html" class="active nav-pill">Products</a>
+                <a href="director.html">Director's Desk</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html" class="nav-cta">Get a Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="eyebrow">B2B Packaging Directory</span>
+            <h1>Corrugated Boxes & Custom Packaging Products</h1>
+            <p>Browse 3-ply, 5-ply, and 7-ply shipping cartons, die-cut mailers, duplex retail boxes, rolls, sheets, and separator pads with instant WhatsApp quote support.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container listing-shell">
+            <aside class="sidebar-panel">
+                <h3>Categories</h3>
+                <div class="sidebar-cats filter-bar">
+                    <button class="filter-btn active" data-filter="all">All Products (16)</button>
+                    <button class="filter-btn" data-filter="shipping">Corrugated & 7-Ply Cartons</button>
+                    <button class="filter-btn" data-filter="printed">Printed & Retail Boxes</button>
+                    <button class="filter-btn" data-filter="rolls">Rolls, Sheets & Boards</button>
+                    <button class="filter-btn" data-filter="specialty">Specialty & Food Boxes</button>
+                </div>
+                <h3>Quick Specs</h3>
+                <ul class="info-list" style="margin-top:8px; gap:10px;">
+                    <li><strong>Ply Ratings</strong><span>3-Ply, 5-Ply & 7-Ply Kraft</span></li>
+                    <li><strong>Flutes</strong><span>E, B, C & Double-Wall BC</span></li>
+                    <li><strong>MOQ & Dispatch</strong><span>Bulk B2B & Custom Die-Lines</span></li>
+                </ul>
+                <div class="btn-group" style="margin-top:18px;">
+                    <a class="btn btn-wa wa-inquiry" data-product="Product Listing Bulk Quote" style="width:100%;">WhatsApp Catalog Desk</a>
+                </div>
+            </aside>
+
+            <div>
+                <div class="listing-meta">
+                    <div><strong id="listingCount">Showing 16 packaging products</strong> · Hover any image for preview, click for specs</div>
+                    <div class="search-sort" style="margin:0;">
+                        <input type="search" id="productSearch" placeholder="Search cartons, 7-ply, rolls..." aria-label="Search products" />
+                        <select id="productSort" aria-label="Sort products">
+                            <option value="default">Sort: Featured</option>
+                            <option value="az">Name: A to Z</option>
+                            <option value="za">Name: Z to A</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="product-grid" data-catalog>
+                    <article class="product-card listing-row-card" data-category="shipping" data-cat-label="Shipping" data-img="images/shipping-carton.jpg" data-title="Shipping Cartons" data-desc="Heavy-duty outer corrugated shipping cartons built for warehousing, e-commerce fulfillment, and stacked transit." data-specs="3-Ply / 5-Ply | Custom L×W×H | Flexo Logo Print">
+                        <div class="product-media open-modal"><img src="images/shipping-carton.jpg" alt="Shipping Cartons" /><span class="cat-pill">Shipping</span><div class="hover-window"><img src="images/shipping-carton.jpg" alt="Preview" /><h4>Shipping Cartons</h4><p>Outer cartons engineered for stacking and safe dispatch.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                        <div class="product-body"><div class="spec-badges"><span class="spec-tag">3/5-Ply</span><span class="spec-tag">Custom Size</span></div><h3>Shipping Cartons</h3><p>Durable outer cartons for logistics, FMCG, and courier fulfillment.</p><div class="product-actions"><button class="link-btn open-modal">Specs</button><a class="link-btn orange wa-inquiry" data-product="Shipping Cartons">Get Quote →</a></div></div>
+                    </article>
+
+                    <article class="product-card listing-row-card" data-category="specialty" data-cat-label="Specialty" data-img="images/die-cut-boxes.jpg" data-title="Die-Cut Boxes" data-desc="Precision die-cut self-locking mailer and gift boxes offering clean assembly without excess tape." data-specs="E/B/C Flute | Custom Die-Line | Brand Ready">
+                        <div class="product-media open-modal"><img src="images/die-cut-boxes.jpg" alt="Die-Cut Boxes" /><span class="cat-pill">Specialty</span><div class="hover-window"><img src="images/die-cut-boxes.jpg" alt="Preview" /><h4>Die-Cut Boxes</h4><p>Snug self-locking cartons for D2C and retail kits.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                        <div class="product-body"><div class="spec-badges"><span class="spec-tag">Self-Lock</span><span class="spec-tag">Die-Cut</span></div><h3>Die-Cut Boxes</h3><p>Custom-profile boxes with locking flaps and crisp folds.</p><div class="product-actions"><button class="link-btn open-modal">Specs</button><a class="link-btn orange wa-inquiry" data-product="Die-Cut Boxes">Get Quote →</a></div></div>
+                    </article>
+
+                    <article class="product-card listing-row-card" data-category="shipping" data-cat-label="Shipping" data-img="images/corrugated-box-open.jpg" data-title="Regular Slotted Cartons" data-desc="Economical RSC corrugated boxes with equal flaps for high-volume industrial packing and sealing." data-specs="Standard RSC | High Burst Factor | Fast Turnaround">
+                        <div class="product-media open-modal"><img src="images/corrugated-box-open.jpg" alt="Regular Slotted Cartons" /><span class="cat-pill">Shipping</span><div class="hover-window"><img src="images/corrugated-box-open.jpg" alt="Preview" /><h4>Regular Slotted Cartons</h4><p>Universal open-top cartons for fast line packing.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                        <div class="product-body"><div class="spec-badges"><span class="spec-tag">RSC</span><span class="spec-tag">Bulk Ready</span></div><h3>Regular Slotted Cartons</h3><p>Cost-effective universal boxes for daily warehouse operations.</p><div class="product-actions"><button class="link-btn open-modal">Specs</button><a class="link-btn orange wa-inquiry" data-product="Regular Slotted Cartons">Get Quote →</a></div></div>
+                    </article>
+
+                    <article class="product-card listing-row-card" data-category="rolls" data-cat-label="Rolls & Sheets" data-img="images/corrugated-rolls.jpg" data-title="Corrugated Rolls" data-desc="Flexible 2-ply kraft corrugated rolls for cushioning glassware, hardware, and furniture edges." data-specs="2-Ply Kraft | Custom Widths | Recyclable">
+                        <div class="product-media open-modal"><img src="images/corrugated-rolls.jpg" alt="Corrugated Rolls" /><span class="cat-pill">Rolls</span><div class="hover-window"><img src="images/corrugated-rolls.jpg" alt="Preview" /><h4>Corrugated Rolls</h4><p>Shock-absorbing kraft wraps for surface protection.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                        <div class="product-body"><div class="spec-badges"><span class="spec-tag">2-Ply Roll</span><span class="spec-tag">Cushioning</span></div><h3>Corrugated Rolls</h3><p>Flexible protective wrap rolls for fragile and metal goods.</p><div class="product-actions"><button class="link-btn open-modal">Specs</button><a class="link-btn orange wa-inquiry" data-product="Corrugated Rolls">Get Quote →</a></div></div>
+                    </article>
+
+                    <article class="product-card listing-row-card" data-category="rolls" data-cat-label="Rolls & Sheets" data-img="images/printed-corrugated-rolls.jpg" data-title="Printed Corrugated Rolls" data-desc="Custom branded corrugated rolls combining surface protection with repeat logo visibility." data-specs="1–2 Colour Flexo | Custom Roll Lengths">
+                        <div class="product-media open-modal"><img src="images/printed-corrugated-rolls.jpg" alt="Printed Corrugated Rolls" /><span class="cat-pill">Rolls</span><div class="hover-window"><img src="images/printed-corrugated-rolls.jpg" alt="Preview" /><h4>Printed Corrugated Rolls</h4><p>Protective rolls printed with your company identity.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                        <div class="product-body"><div class="spec-badges"><span class="spec-tag">Branded</span><span class="spec-tag">Flexo Print</span></div><h3>Printed Corrugated Rolls</h3><p>Custom-printed wrapping rolls for branded dispatch.</p><div class="product-actions"><button class="link-btn open-modal">Specs</button><a class="link-btn orange wa-inquiry" data-product="Printed Corrugated Rolls">Get Quote →</a></div></div>
+                    </article>
+
+                    <article class="product-card listing-row-card" data-category="specialty" data-cat-label="Specialty" data-img="images/file-storage-boxes.jpg" data-title="File Storage Boxes" data-desc="Stackable archive cartons with reinforced carry handles and lids for offices and record rooms." data-specs="Archive Grade | Reinforced Handles | Stackable">
+                        <div class="product-media open-modal"><img src="images/file-storage-boxes.jpg" alt="File Storage Boxes" /><span class="cat-pill">Specialty</span><div class="hover-window"><img src="images/file-storage-boxes.jpg" alt="Preview" /><h4>File Storage Boxes</h4><p>Rigid record boxes for files and compliance archives.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                        <div class="product-body"><div class="spec-badges"><span class="spec-tag">Archive</span><span class="spec-tag">Handle Cut</span></div><h3>File Storage Boxes</h3><p>Clean, stackable storage boxes for documents and files.</p><div class="product-actions"><button class="link-btn open-modal">Specs</button><a class="link-btn orange wa-inquiry" data-product="File Storage Boxes">Get Quote →</a></div></div>
+                    </article>
+
+                    <article class="product-card listing-row-card" data-category="printed" data-cat-label="Printed & Retail" data-img="images/display-boxes.jpg" data-title="Display Boxes" data-desc="Countertop and shelf-ready display cartons engineered to highlight retail SKUs cleanly." data-specs="Custom Cutouts | Offset/Flexo | Fast Setup">
+                        <div class="product-media open-modal"><img src="images/display-boxes.jpg" alt="Display Boxes" /><span class="cat-pill">Retail</span><div class="hover-window"><img src="images/display-boxes.jpg" alt="Preview" /><h4>Display Boxes</h4><p>Point-of-sale trays for retail shelves and counters.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                        <div class="product-body"><div class="spec-badges"><span class="spec-tag">POP Display</span><span class="spec-tag">Retail</span></div><h3>Display Boxes</h3><p>Shelf-ready display cartons for FMCG and consumer packs.</p><div class="product-actions"><button class="link-btn open-modal">Specs</button><a class="link-btn orange wa-inquiry" data-product="Display Boxes">Get Quote →</a></div></div>
+                    </article>
+
+                    <article class="product-card listing-row-card" data-category="specialty" data-cat-label="Specialty" data-img="images/pizza-boxes.jpg" data-title="Pizza Boxes" data-desc="Food-grade ventilated corrugated pizza boxes built for heat retention and clean delivery." data-specs="Food-Grade Board | Vent Holes | Custom Print">
+                        <div class="product-media open-modal"><img src="images/pizza-boxes.jpg" alt="Pizza Boxes" /><span class="cat-pill">Food</span><div class="hover-window"><img src="images/pizza-boxes.jpg" alt="Preview" /><h4>Pizza Boxes</h4><p>Hygienic delivery cartons for QSR and pizzerias.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                        <div class="product-body"><div class="spec-badges"><span class="spec-tag">Food-Grade</span><span class="spec-tag">Vented</span></div><h3>Pizza Boxes</h3><p>Sturdy takeaway boxes in standard and custom diameters.</p><div class="product-actions"><button class="link-btn open-modal">Specs</button><a class="link-btn orange wa-inquiry" data-product="Pizza Boxes">Get Quote →</a></div></div>
+                    </article>
+
+                    <article class="product-card listing-row-card" data-category="rolls" data-cat-label="Rolls & Sheets" data-img="images/corrugated-sheets.jpg" data-title="Corrugated Sheets" data-desc="Flat cut-to-size corrugated sheets for pallet interleaving, backing, and protective layers." data-specs="3/5/7-Ply Sheets | Custom Dimensions">
+                        <div class="product-media open-modal"><img src="images/corrugated-sheets.jpg" alt="Corrugated Sheets" /><span class="cat-pill">Sheets</span><div class="hover-window"><img src="images/corrugated-sheets.jpg" alt="Preview" /><h4>Corrugated Sheets</h4><p>Flat boards for pallet stabilization and layering.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                        <div class="product-body"><div class="spec-badges"><span class="spec-tag">Cut-to-Size</span><span class="spec-tag">Pallet Pad</span></div><h3>Corrugated Sheets</h3><p>Flat corrugated pads for layering and load separation.</p><div class="product-actions"><button class="link-btn open-modal">Specs</button><a class="link-btn orange wa-inquiry" data-product="Corrugated Sheets">Get Quote →</a></div></div>
+                    </article>
+
+                    <article class="product-card listing-row-card" data-category="rolls" data-cat-label="Rolls & Sheets" data-img="images/separator-sheets.jpg" data-title="Separator Sheets" data-desc="Internal partitions and grid dividers that keep bottles, jars, and components separated." data-specs="Custom Grid Slots | Impact Protection">
+                        <div class="product-media open-modal"><img src="images/separator-sheets.jpg" alt="Separator Sheets" /><span class="cat-pill">Sheets</span><div class="hover-window"><img src="images/separator-sheets.jpg" alt="Preview" /><h4>Separator Sheets</h4><p>Dividers for glass, jars, and precision parts.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                        <div class="product-body"><div class="spec-badges"><span class="spec-tag">Partitions</span><span class="spec-tag">Fragile Safe</span></div><h3>Separator Sheets</h3><p>Interlocking pads and dividers for zero-scuff transit.</p><div class="product-actions"><button class="link-btn open-modal">Specs</button><a class="link-btn orange wa-inquiry" data-product="Separator Sheets">Get Quote →</a></div></div>
+                    </article>
+
+                    <article class="product-card listing-row-card" data-category="printed" data-cat-label="Printed & Retail" data-img="images/duplex-multicolour-boxes.jpg" data-title="Duplex Multicolour Boxes" data-desc="Full-colour offset duplex cartons laminated onto fluted board for high-impact retail shelving." data-specs="CMYK Offset | Matte / Gloss Lamination">
+                        <div class="product-media open-modal"><img src="images/duplex-multicolour-boxes.jpg" alt="Duplex Multicolour Boxes" /><span class="cat-pill">Printed</span><div class="hover-window"><img src="images/duplex-multicolour-boxes.jpg" alt="Preview" /><h4>Duplex Multicolour Boxes</h4><p>Vibrant retail packaging with structural rigidity.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                        <div class="product-body"><div class="spec-badges"><span class="spec-tag">CMYK</span><span class="spec-tag">Laminated</span></div><h3>Duplex Multicolour Boxes</h3><p>High-clarity laminated cartons for consumer brands.</p><div class="product-actions"><button class="link-btn open-modal">Specs</button><a class="link-btn orange wa-inquiry" data-product="Duplex Multicolour Boxes">Get Quote →</a></div></div>
+                    </article>
+
+                    <article class="product-card listing-row-card" data-category="rolls" data-cat-label="Rolls & Sheets" data-img="images/corrugated-board-layers.jpg" data-title="Corrugated Board Layers" data-desc="Multi-layer flute boards engineered for compression strength, cushioning, and dimensional stability." data-specs="E, B, C & BC Flute Combinations">
+                        <div class="product-media open-modal"><img src="images/corrugated-board-layers.jpg" alt="Corrugated Board Layers" /><span class="cat-pill">Boards</span><div class="hover-window"><img src="images/corrugated-board-layers.jpg" alt="Preview" /><h4>Corrugated Board Layers</h4><p>Multi-wall kraft boards for heavy load support.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                        <div class="product-body"><div class="spec-badges"><span class="spec-tag">Multi-Flute</span><span class="spec-tag">High ECT</span></div><h3>Corrugated Board Layers</h3><p>Engineered kraft board layers for crush resistance.</p><div class="product-actions"><button class="link-btn open-modal">Specs</button><a class="link-btn orange wa-inquiry" data-product="Corrugated Board Layers">Get Quote →</a></div></div>
+                    </article>
+
+                    <article class="product-card listing-row-card" data-category="shipping" data-cat-label="Shipping" data-img="images/corrugated-7ply.jpg" data-title="7-Ply Heavy-Duty Boxes" data-desc="Triple-wall 7-ply corrugated cartons built for export shipments, machinery, and heavy industrial loads." data-specs="7-Ply Triple Wall | Export Grade">
+                        <div class="product-media open-modal"><img src="images/corrugated-7ply.jpg" alt="7-Ply Heavy-Duty Boxes" /><span class="cat-pill">Heavy Duty</span><div class="hover-window"><img src="images/corrugated-7ply.jpg" alt="Preview" /><h4>7-Ply Heavy-Duty Boxes</h4><p>Maximum burst strength for export and heavy loads.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                        <div class="product-body"><div class="spec-badges"><span class="spec-tag">7-Ply</span><span class="spec-tag">Export</span></div><h3>7-Ply Heavy-Duty Boxes</h3><p>Triple-wall cartons for industrial and export dispatch.</p><div class="product-actions"><button class="link-btn open-modal">Specs</button><a class="link-btn orange wa-inquiry" data-product="7-Ply Heavy-Duty Boxes">Get Quote →</a></div></div>
+                    </article>
+
+                    <article class="product-card listing-row-card" data-category="shipping" data-cat-label="Shipping" data-img="images/corrugated-boxes.jpg" data-title="Corrugated Boxes" data-desc="All-purpose kraft corrugated cartons configurable by GSM, flute, size, and outer branding." data-specs="Custom Sizes | Plain or Printed | Bulk Ready">
+                        <div class="product-media open-modal"><img src="images/corrugated-boxes.jpg" alt="Corrugated Boxes" /><span class="cat-pill">Shipping</span><div class="hover-window"><img src="images/corrugated-boxes.jpg" alt="Preview" /><h4>Corrugated Boxes</h4><p>Reliable recyclable boxes across supply chains.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                        <div class="product-body"><div class="spec-badges"><span class="spec-tag">Kraft</span><span class="spec-tag">All-Purpose</span></div><h3>Corrugated Boxes</h3><p>Versatile corrugated boxes tailored to B2B shipments.</p><div class="product-actions"><button class="link-btn open-modal">Specs</button><a class="link-btn orange wa-inquiry" data-product="Corrugated Boxes">Get Quote →</a></div></div>
+                    </article>
+
+                    <article class="product-card listing-row-card" data-category="specialty" data-cat-label="Specialty" data-img="images/shoe-boxes.jpg" data-title="Shoe Boxes" data-desc="Footwear boxes with neat folding geometry, ventilation holes, and custom retail branding." data-specs="Lid / Flip Styles | Custom Size & Print">
+                        <div class="product-media open-modal"><img src="images/shoe-boxes.jpg" alt="Shoe Boxes" /><span class="cat-pill">Footwear</span><div class="hover-window"><img src="images/shoe-boxes.jpg" alt="Preview" /><h4>Shoe Boxes</h4><p>Sturdy branded boxes crafted for footwear retail.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                        <div class="product-body"><div class="spec-badges"><span class="spec-tag">Footwear</span><span class="spec-tag">Ventilated</span></div><h3>Shoe Boxes</h3><p>Stackable branded footwear cartons for stores and D2C.</p><div class="product-actions"><button class="link-btn open-modal">Specs</button><a class="link-btn orange wa-inquiry" data-product="Shoe Boxes">Get Quote →</a></div></div>
+                    </article>
+
+                    <article class="product-card listing-row-card" data-category="printed" data-cat-label="Printed & Retail" data-img="images/mono-cartons.jpg" data-title="Mono Cartons" data-desc="Precision paperboard mono cartons for pharmaceuticals, cosmetics, personal care, and food packs." data-specs="ITC / Duplex Board | Offset Print | Gloss/Matte">
+                        <div class="product-media open-modal"><img src="images/mono-cartons.jpg" alt="Mono Cartons" /><span class="cat-pill">Printed</span><div class="hover-window"><img src="images/mono-cartons.jpg" alt="Preview" /><h4>Mono Cartons</h4><p>Folding cartons for pharma, cosmetics, and FMCG.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                        <div class="product-body"><div class="spec-badges"><span class="spec-tag">Pharma/FMCG</span><span class="spec-tag">Offset</span></div><h3>Mono Cartons</h3><p>Crisp folding cartons with accurate glue-flap tolerances.</p><div class="product-actions"><button class="link-btn open-modal">Specs</button><a class="link-btn orange wa-inquiry" data-product="Mono Cartons">Get Quote →</a></div></div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal" id="productModal">
+        <div class="modal-card">
+            <button class="modal-close" aria-label="Close">×</button>
+            <img id="modalImg" src="" alt="" />
+            <div class="modal-body">
+                <span class="eyebrow" id="modalCat" style="margin-bottom:10px; color:var(--orange); background:var(--orange-soft);"></span>
+                <h2 id="modalTitle" style="margin-bottom:10px; color:var(--blue-dark);"></h2>
+                <p id="modalDesc" style="color:var(--muted); margin-bottom:14px;"></p>
+                <p id="modalSpecs" style="font-size:0.88rem; font-weight:600; color:var(--blue-dark); margin-bottom:22px;"></p>
+                <div class="btn-group">
+                    <a id="modalWaBtn" class="btn btn-wa">Inquire on WhatsApp</a>
+                    <a href="contact.html" class="btn btn-blue">Quote Form</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><h4 style="font-size:1.3rem;">Box<span style="color:var(--orange);">wala</span></h4><p>Corrugated cartons, die-cut boxes, rolls, sheets, and custom printed packaging.</p></div>
+                <div><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="director.html">Director's Desk</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+                <div><h4>Direct Desk</h4><ul><li>Email: sales@boxwala.co.in</li><li><a class="wa-inquiry" data-product="General Inquiry">WhatsApp Sales Desk</a></li></ul></div>
+            </div>
+            <div class="footer-bottom">© 2026 Boxwala Packaging. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <a class="whatsapp-float" aria-label="Chat on WhatsApp for Inquiry" title="Inquire on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.82 3 3 8.82 3 16c0 2.3.6 4.56 1.74 6.55L3 29l6.65-1.71A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm7.56 18.42c-.32.9-1.85 1.72-2.58 1.83-.69.1-1.56.14-2.52-.16-.58-.18-1.33-.43-2.29-.84-4.03-1.74-6.66-5.8-6.86-6.07-.2-.27-1.64-2.18-1.64-4.16s1.04-2.95 1.4-3.35c.37-.4.8-.5 1.07-.5.27 0 .54 0 .77.01.25.01.58-.09.91.69.34.8 1.14 2.78 1.24 2.98.1.2.17.44.03.71-.13.27-.2.44-.4.68-.2.24-.42.53-.6.71-.2.2-.41.42-.18.82.24.4 1.06 1.75 2.28 2.83 1.57 1.4 2.89 1.83 3.3 2.04.4.2.64.17.88-.1.24-.27 1.01-1.18 1.28-1.58.27-.4.54-.34.91-.2.37.13 2.35 1.11 2.75 1.31.4.2.67.3.77.47.1.17.1.98-.22 1.88z" /></svg></a>
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const countEl = document.getElementById("listingCount");
+            const grid = document.querySelector(".product-grid[data-catalog]");
+            const updateCount = () => {
+                if (!countEl || !grid) return;
+                const visible = [...grid.querySelectorAll(".product-card")].filter((el) => el.style.display !== "none").length;
+                countEl.textContent = `Showing ${visible} packaging product${visible === 1 ? "" : "s"}`;
+            };
+            document.querySelectorAll(".filter-btn").forEach((b) => b.addEventListener("click", () => setTimeout(updateCount, 0)));
+            document.getElementById("productSearch")?.addEventListener("input", () => setTimeout(updateCount, 0));
+            document.getElementById("productSort")?.addEventListener("change", () => setTimeout(updateCount, 0));
+        });
+    </script>
+</body>
+</html>

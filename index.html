@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boxwala | Corrugated Boxes & Custom Packaging</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+.brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-logo {
+      height: 120px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+    }
+    .footer-logo {
+      height: 54px;
+      width: auto;
+      display: block;
+      margin-bottom: 12px;
+      background: #fff;
+      padding: 6px 10px;
+      border-radius: 8px;
+    }
+    .estimator-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .estimator-form-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .estimator-result {
+      background: linear-gradient(160deg, var(--blue-dark), var(--blue));
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 28px;
+      border-top: 5px solid var(--orange);
+      box-shadow: var(--shadow-lg);
+    }
+    .estimate-price {
+      font-size: clamp(1.8rem, 3vw, 2.4rem);
+      font-weight: 800;
+      color: #ffba85;
+      margin: 8px 0 4px;
+    }
+    .estimate-meta {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin: 18px 0 22px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 0.88rem;
+    }
+    .estimate-meta span { display: block; color: #b9d1ea; font-size: 0.78rem; }
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+    .testimonial-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+    .testimonial-card .stars { color: var(--orange); font-weight: 800; margin-bottom: 10px; }
+    .testimonial-card p { color: var(--text); font-size: 0.94rem; margin-bottom: 14px; }
+    .testimonial-card strong { color: var(--blue-dark); font-size: 0.9rem; }
+    @media (max-width: 900px) {
+      .estimator-grid { grid-template-columns: 1fr; }
+      .estimator-form-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+    
+
+    <!-- Hero Slider (Boxwaale-style value-first slides) -->
+    <!-- Top Utility & Pill Nav (Boxwaale-style) -->
+    <div class="utility-bar">
+        <div class="container utility-inner">
+            <span>PACKAGING THAT BUILDS YOUR BRAND</span>
+            <div class="utility-meta">
+                <a href="mailto:sales@boxwala.co.in">✉ sales@boxwala.co.in</a>
+                <a href="tel:+919158000916">☏ +91 9158000916</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="navbar boxwaale-nav">
+        <div class="container nav-inner">
+             <a href="index.html" class="brand">
+                <img src="images/boxwala-logo.png" alt="Boxwala - Corrugated Box Manufacturer" class="brand-logo" />
+
+            </a>
+            <button class="menu-toggle" aria-label="Menu">☰</button>
+            <nav class="nav-links">
+                <a href="index.html" class="active nav-pill">Home</a>
+                <a href="products.html">All Products</a>
+                <a href="#price-calculator" class="nav-calc">Price Calculator <span class="badge-free">FREE</span></a>
+                <a href="director.html">Director's Desk</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="nav-expert">Ask an Expert ↗</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Slider (Boxwaale Editorial Layout) -->
+    <section class="hero-slider bw-hero">
+        <div class="slide active">
+            <img src="images/corrugated-boxes.jpg" alt="Custom Corrugated Packaging Boxes" class="slide-bg" />
+            <div class="slide-overlay bw-overlay"></div>
+            <div class="container slide-content bw-content">
+                <span class="bw-kicker">— PACKAGING · SINCE 1997</span>
+                <h1>Great Packaging<br />Starts Here</h1>
+                <p>Custom corrugated boxes for shipping, storage, and standout product presentation.</p>
+                <div class="btn-group">
+                    <a href="products.html" class="btn bw-btn-light">Shop All Boxes →</a>
+                    <a href="contact.html" class="btn bw-btn-ghost">Request a quote ↗</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="images/corrugated-7ply.jpg" alt="7-Ply Heavy Duty Cartons" class="slide-bg" />
+            <div class="slide-overlay bw-overlay"></div>
+            <div class="container slide-content bw-content">
+                <span class="bw-kicker">— 3, 5 & 7-PLY · EXPORT GRADE</span>
+                <h1>Built to Hold<br />Every Load</h1>
+                <p>High-burst corrugated cartons, flute layers, and separator sheets engineered for dispatch.</p>
+                <div class="btn-group">
+                    <a href="products.html" class="btn bw-btn-light">View Heavy-Duty →</a>
+                    <a class="btn bw-btn-ghost wa-inquiry" data-product="7-Ply Heavy Duty Boxes">WhatsApp Desk ↗</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="images/duplex-multicolour-boxes.jpg" alt="Custom Printed Retail Boxes" class="slide-bg" />
+            <div class="slide-overlay bw-overlay"></div>
+            <div class="container slide-content bw-content">
+                <span class="bw-kicker">— DUPLEX & MONO CARTONS</span>
+                <h1>Unboxing That<br />Defines Your Brand</h1>
+                <p>Offset and flexo printed cartons, die-cut mailers, and branded wrapping rolls.</p>
+                <div class="btn-group">
+                    <a href="#price-calculator" class="btn bw-btn-light">Estimate Price →</a>
+                    <a href="director.html" class="btn bw-btn-ghost">Director's Desk ↗</a>
+                </div>
+            </div>
+        </div>
+
+        <a href="contact.html" class="side-enquiry-tab">Enquiry</a>
+
+        <button class="slider-arrow prev" aria-label="Previous slide">‹</button>
+        <button class="slider-arrow next" aria-label="Next slide">›</button>
+        <div class="slider-dots">
+            <button class="dot active" aria-label="Slide 1"></button>
+            <button class="dot" aria-label="Slide 2"></button>
+            <button class="dot" aria-label="Slide 3"></button>
+        </div>
+        <div class="slider-progress"></div>
+    </section>
+    <!--<section class="hero-slider">
+      <div class="slide active">
+        <img src="images/corrugated-boxes.jpg" alt="Custom Corrugated Packaging Boxes" class="slide-bg" />
+        <div class="slide-overlay"></div>
+        <div class="container slide-content">
+          <span class="eyebrow">Custom Corrugated & B2B Supply</span>
+          <h1>Great Packaging Starts Here</h1>
+          <p>Custom corrugated boxes for shipping, storage, and standout product presentation—built to fit your dimensions and dispatch schedule.</p>
+          <div class="btn-group">
+            <a href="products.html" class="btn btn-primary">Shop All Boxes</a>
+            <a href="#price-calculator" class="btn btn-outline">Estimate Price</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide">
+        <img src="images/die-cut-boxes.jpg" alt="Die-Cut Mailer Boxes" class="slide-bg" />
+        <div class="slide-overlay"></div>
+        <div class="container slide-content">
+          <span class="eyebrow">E-Commerce & D2C Dispatch</span>
+          <h1>Your Product. The Right Fit.</h1>
+          <p>Self-locking mailer boxes, 3-ply and 5-ply cartons, and clean internal cushioning for everyday order fulfillment.</p>
+          <div class="btn-group">
+            <a href="products.html" class="btn btn-blue">Explore Mailers</a>
+            <a class="btn btn-wa wa-inquiry" data-product="E-Commerce Mailer Boxes">WhatsApp Inquiry</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide">
+        <img src="images/duplex-multicolour-boxes.jpg" alt="Custom Printed Retail Boxes" class="slide-bg" />
+        <div class="slide-overlay"></div>
+        <div class="container slide-content">
+          <span class="eyebrow">Brand & Unboxing Experience</span>
+          <h1>Make Your First Impression Count</h1>
+          <p>Duplex multicolour boxes, mono cartons, and branded wrapping rolls with crisp offset and flexo printing.</p>
+          <div class="btn-group">
+            <a href="contact.html" class="btn btn-primary">Request a Quote</a>
+            <a href="director.html" class="btn btn-outline">Director's Desk</a>
+          </div>
+        </div>
+      </div>
+
+      <button class="slider-arrow prev" aria-label="Previous slide">‹</button>
+      <button class="slider-arrow next" aria-label="Next slide">›</button>
+      <div class="slider-dots">
+        <button class="dot active" aria-label="Slide 1"></button>
+        <button class="dot" aria-label="Slide 2"></button>
+        <button class="dot" aria-label="Slide 3"></button>
+      </div>
+      <div class="slider-progress"></div>
+    </section>-->
+    <!-- 4-Pillar Trust Strip -->
+    <section class="stats-bar">
+        <div class="container stats-grid">
+            <div class="stat"><h3>16+ Lines</h3><p>Cartons, Rolls, Sheets & Mailers</p></div>
+            <div class="stat"><h3>3–7 Ply</h3><p>Custom GSM & Flute Strength</p></div>
+            <div class="stat"><h3>100%</h3><p>Recyclable Kraft Material</p></div>
+            <div class="stat"><h3>Pan-India</h3><p>Bulk B2B Dispatch Network</p></div>
+        </div>
+    </section>
+
+    <!-- Instant Box Price Estimator (inspired by Boxwaale's calculator) -->
+    <section id="price-calculator" class="section section-alt">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="kicker">Instant Indicative Estimator</span>
+                <h2>Know Your Box Price Before You Enquire</h2>
+                <p>Configure dimensions, ply, GSM, print coverage, and quantity for an approximate estimate—then share directly on WhatsApp.</p>
+            </div>
+
+            <div class="estimator-grid reveal">
+                <div class="info-card">
+                    <div class="estimator-form-grid">
+                        <div class="form-group">
+                            <label for="boxL">Length (in)</label>
+                            <input type="number" id="boxL" min="2" max="60" step="0.5" value="12" />
+                        </div>
+                        <div class="form-group">
+                            <label for="boxW">Width (in)</label>
+                            <input type="number" id="boxW" min="2" max="60" step="0.5" value="10" />
+                        </div>
+                        <div class="form-group">
+                            <label for="boxH">Height (in)</label>
+                            <input type="number" id="boxH" min="1" max="60" step="0.5" value="6" />
+                        </div>
+                        <div class="form-group">
+                            <label for="boxPly">Board Ply</label>
+                            <select id="boxPly">
+                                <option value="3">3 Ply (Light / Inner)</option>
+                                <option value="5" selected>5 Ply (Shipping / Stacking)</option>
+                                <option value="7">7 Ply (Heavy / Export)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="boxGsm">Kraft GSM</label>
+                            <select id="boxGsm">
+                                <option value="120">120 GSM</option>
+                                <option value="150" selected>150 GSM</option>
+                                <option value="180">180 GSM</option>
+                                <option value="220">220 GSM</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="boxPrint">Printing</label>
+                            <select id="boxPrint">
+                                <option value="plain" selected>Plain Kraft</option>
+                                <option value="1c">1-Colour Flexo</option>
+                                <option value="2c">2-Colour Flexo</option>
+                                <option value="multi">Multicolour / Duplex</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group" style="margin-top:14px;">
+                        <label for="boxQty">Order Quantity (units)</label>
+                        <input type="number" id="boxQty" min="100" max="100000" step="100" value="1000" />
+                    </div>
+                </div>
+
+                <div class="estimator-result">
+                    <span class="eyebrow" style="margin-bottom:8px;">Indicative Estimate (Excl. GST)</span>
+                    <div id="estRange" class="estimate-price">₹—</div>
+                    <p id="estUnit" style="color:#dce9f5; font-size:0.94rem;">Approx. ₹— per box</p>
+                    <div class="estimate-meta">
+                        <div><span>Board Area</span><strong id="estArea">0.00 sq ft</strong></div>
+                        <div><span>Selected Batch</span><strong id="estQtyLabel">1,000 boxes</strong></div>
+                    </div>
+                    <div class="btn-group">
+                        <a id="estWaBtn" class="btn btn-wa" style="width:100%;">Share Estimate on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Catalog -->
+    <section class="section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="kicker">Popular Packaging Lines</span>
+                <h2>Built Around Your Product</h2>
+                <p>Hover over any card to open the floating preview window, or click to inspect full specifications.</p>
+            </div>
+            <div class="product-grid">
+                <article class="product-card reveal" data-category="shipping" data-cat-label="Shipping" data-img="images/shipping-carton.jpg" data-title="Shipping Cartons" data-desc="Durable outer corrugated cartons engineered for warehousing, e-commerce, and pan-India transit." data-specs="3-Ply / 5-Ply | Custom L×W×H | Plain or Printed">
+                    <div class="product-media open-modal"><img src="images/shipping-carton.jpg" alt="Shipping Cartons" /><span class="cat-pill">Shipping</span><div class="hover-window"><img src="images/shipping-carton.jpg" alt="Preview" /><h4>Shipping Cartons</h4><p>Outer cartons engineered for stacking and safe dispatch.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                    <div class="product-body"><h3>Shipping Cartons</h3><p>Outer cartons for e-commerce, FMCG, and warehouse dispatch.</p><div class="product-actions"><button class="link-btn open-modal">Quick View</button><a class="link-btn orange wa-inquiry" data-product="Shipping Cartons">WhatsApp →</a></div></div>
+                </article>
+
+                <article class="product-card reveal" data-category="specialty" data-cat-label="Specialty" data-img="images/pizza-boxes.jpg" data-title="Pizza Boxes" data-desc="Food-grade ventilated corrugated pizza boxes built to keep heat in and deliver cleanly." data-specs="Food-Grade Board | Vent Holes | Custom Sizes">
+                    <div class="product-media open-modal"><img src="images/pizza-boxes.jpg" alt="Pizza Boxes" /><span class="cat-pill">Food</span><div class="hover-window"><img src="images/pizza-boxes.jpg" alt="Preview" /><h4>Pizza Boxes</h4><p>Hygienic delivery boxes for QSR and cloud kitchens.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                    <div class="product-body"><h3>Pizza Boxes</h3><p>Ventilated food-grade cartons for restaurants and delivery.</p><div class="product-actions"><button class="link-btn open-modal">Quick View</button><a class="link-btn orange wa-inquiry" data-product="Pizza Boxes">WhatsApp →</a></div></div>
+                </article>
+
+                <article class="product-card reveal" data-category="shipping" data-cat-label="Heavy Duty" data-img="images/corrugated-7ply.jpg" data-title="7-Ply Heavy-Duty Boxes" data-desc="Triple-wall 7-ply corrugated cartons built for machinery, auto components, and export loads." data-specs="7-Ply Triple Wall | Maximum Burst Strength">
+                    <div class="product-media open-modal"><img src="images/corrugated-7ply.jpg" alt="7-Ply Heavy-Duty Boxes" /><span class="cat-pill">Heavy Duty</span><div class="hover-window"><img src="images/corrugated-7ply.jpg" alt="Preview" /><h4>7-Ply Heavy-Duty Boxes</h4><p>Export-grade triple-wall cartons for heavy loads.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                    <div class="product-body"><h3>7-Ply Heavy-Duty Boxes</h3><p>Triple-wall protection for industrial and export shipping.</p><div class="product-actions"><button class="link-btn open-modal">Quick View</button><a class="link-btn orange wa-inquiry" data-product="7-Ply Heavy-Duty Boxes">WhatsApp →</a></div></div>
+                </article>
+
+                <article class="product-card reveal" data-category="printed" data-cat-label="Printed" data-img="images/mono-cartons.jpg" data-title="Mono Cartons" data-desc="Crisp paperboard folding cartons ideal for cosmetics, pharma, supplements, and retail goods." data-specs="ITC / Duplex Board | Offset Print | Gloss/Matte">
+                    <div class="product-media open-modal"><img src="images/mono-cartons.jpg" alt="Mono Cartons" /><span class="cat-pill">Printed</span><div class="hover-window"><img src="images/mono-cartons.jpg" alt="Preview" /><h4>Mono Cartons</h4><p>Folding cartons for pharma, beauty, and consumer packs.</p><div class="hover-hint">Click to enlarge →</div></div></div>
+                    <div class="product-body"><h3>Mono Cartons</h3><p>Precision retail cartons with clean branding finishes.</p><div class="product-actions"><button class="link-btn open-modal">Quick View</button><a class="link-btn orange wa-inquiry" data-product="Mono Cartons">WhatsApp →</a></div></div>
+                </article>
+            </div>
+            <div style="text-align:center; margin-top:38px;"><a href="products.html" class="btn btn-blue">Browse All 16 Products →</a></div>
+        </div>
+    </section>
+
+    <!-- Customer Feedback -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="kicker">Buyer Feedback</span>
+                <h2>Trusted by Growing Brands</h2>
+                <p>Consistent board quality, flat-stacking storage, and dependable batch sizing.</p>
+            </div>
+            <div class="testimonial-grid reveal">
+                <article class="testimonial-card"><div class="stars">★★★★★</div><p>“The 5-ply cartons hold their edge weight through multi-hub courier sorting and store flat before packing.”</p><strong>Operations Lead, Dips Biotech</strong></article>
+                <article class="testimonial-card"><div class="stars">★★★★★</div><p>“Custom die-cut mailers and duplex sleeves elevated our unboxing without slowing down daily dispatch.”</p><strong>Founder, Mahekar Engineering</strong></article>
+                <article class="testimonial-card"><div class="stars">★★★★★</div><p>“Clear GSM specs, responsive WhatsApp estimates, and reliable repeat batches for seasonal peaks.”</p><strong>Procurement Manager, Talbross</strong></article>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal" id="productModal">
+        <div class="modal-card">
+            <button class="modal-close" aria-label="Close">×</button>
+            <img id="modalImg" src="" alt="" />
+            <div class="modal-body">
+                <span class="eyebrow" id="modalCat" style="margin-bottom:10px; color:var(--orange); background:var(--orange-soft);"></span>
+                <h2 id="modalTitle" style="margin-bottom:10px; color:var(--blue-dark);"></h2>
+                <p id="modalDesc" style="color:var(--muted); margin-bottom:14px;"></p>
+                <p id="modalSpecs" style="font-size:0.88rem; font-weight:600; color:var(--blue-dark); margin-bottom:22px;"></p>
+                <div class="btn-group"><a id="modalWaBtn" class="btn btn-wa">Inquire on WhatsApp</a><a href="contact.html" class="btn btn-blue">Quote Form</a></div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><h4 style="font-size:1.3rem;">Box<span style="color:var(--orange);">wala</span></h4><p>Corrugated cartons, die-cut boxes, rolls, sheets, and custom printed retail packaging.</p></div>
+                <div><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="director.html">Director's Desk</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+                <div><h4>Direct Desk</h4><ul><li>Email: sales@boxwala.co.in</li><li><a class="wa-inquiry" data-product="General Inquiry">WhatsApp Sales Desk</a></li></ul></div>
+            </div>
+            <div class="footer-bottom">© 2026 Boxwala Packaging. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <a class="whatsapp-float" aria-label="Chat on WhatsApp for Inquiry" title="Inquire on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.82 3 3 8.82 3 16c0 2.3.6 4.56 1.74 6.55L3 29l6.65-1.71A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm7.56 18.42c-.32.9-1.85 1.72-2.58 1.83-.69.1-1.56.14-2.52-.16-.58-.18-1.33-.43-2.29-.84-4.03-1.74-6.66-5.8-6.86-6.07-.2-.27-1.64-2.18-1.64-4.16s1.04-2.95 1.4-3.35c.37-.4.8-.5 1.07-.5.27 0 .54 0 .77.01.25.01.58-.09.91.69.34.8 1.14 2.78 1.24 2.98.1.2.17.44.03.71-.13.27-.2.44-.4.68-.2.24-.42.53-.6.71-.2.2-.41.42-.18.82.24.4 1.06 1.75 2.28 2.83 1.57 1.4 2.89 1.83 3.3 2.04.4.2.64.17.88-.1.24-.27 1.01-1.18 1.28-1.58.27-.4.54-.34.91-.2.37.13 2.35 1.11 2.75 1.31.4.2.67.3.77.47.1.17.1.98-.22 1.88z" /></svg></a>
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const ids = ["boxL", "boxW", "boxH", "boxPly", "boxGsm", "boxPrint", "boxQty"];
+            const els = Object.fromEntries(ids.map((id) => [id, document.getElementById(id)]));
+            const rangeEl = document.getElementById("estRange");
+            const unitEl = document.getElementById("estUnit");
+            const areaEl = document.getElementById("estArea");
+            const qtyLabelEl = document.getElementById("estQtyLabel");
+            const waBtn = document.getElementById("estWaBtn");
+            const plyRates = { 3: 4.2, 5: 6.4, 7: 8.7 };
+            const printRates = { plain: 0, "1c": 0.4, "2c": 0.75, multi: 1.2 };
+
+            const calc = () => {
+                const L = Math.max(1, Number(els.boxL.value) || 12);
+                const W = Math.max(1, Number(els.boxW.value) || 10);
+                const H = Math.max(1, Number(els.boxH.value) || 6);
+                const ply = Number(els.boxPly.value) || 5;
+                const gsm = Number(els.boxGsm.value) || 150;
+                const printKey = els.boxPrint.value || "plain";
+                const qty = Math.max(50, Math.round(Number(els.boxQty.value) || 1000));
+
+                const area = (2 * (L * W + L * H + W * H)) / 144;
+                const material = area * (plyRates[ply] || 6.4) * (gsm / 150);
+                const conversion = 2.5 + 0.45 * (ply - 3);
+                const printing = area * (printRates[printKey] || 0);
+                const qFactor = qty >= 5000 ? 0.86 : qty >= 2000 ? 0.9 : qty >= 1000 ? 0.94 : 1;
+                const unit = (material + conversion + printing) * qFactor;
+                const total = unit * qty;
+                const low = Math.round(total * 0.92);
+                const high = Math.round(total * 1.08);
+
+                areaEl.textContent = `${area.toFixed(2)} sq ft`;
+                qtyLabelEl.textContent = `${qty.toLocaleString("en-IN")} boxes`;
+                rangeEl.textContent = `₹${low.toLocaleString("en-IN")} – ₹${high.toLocaleString("en-IN")}`;
+                unitEl.textContent = `Approx. ₹${unit.toFixed(2)} per box (before GST & delivery)`;
+
+                const msg = `Hello Boxwala Team, indicative estimate:\nSize: ${L}x${W}x${H} in (${area.toFixed(2)} sq ft)\nPly: ${ply} Ply, ${gsm} GSM\nPrint: ${printKey}\nQty: ${qty}\nEst: ₹${low.toLocaleString("en-IN")} - ₹${high.toLocaleString("en-IN")}`;
+                waBtn.href = `https://wa.me/919158000916?text=${encodeURIComponent(msg)}`;
+                waBtn.target = "_blank";
+                waBtn.rel = "noopener noreferrer";
+            };
+
+            ids.forEach((id) => els[id]?.addEventListener("input", calc));
+            ids.forEach((id) => els[id]?.addEventListener("change", calc));
+            calc();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Quote | Boxwala Packaging</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="utility-bar">
+        <div class="container utility-inner">
+            <span>PACKAGING THAT BUILDS YOUR BRAND</span>
+            <div class="utility-meta">
+                <a href="mailto:sales@boxwala.co.in">✉ sales@boxwala.co.in</a>
+                <a href="tel:+919158000916">☏ +91 9158000916</a>
+            </div>
+        </div>
+    </div>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <!--<a href="index.html" class="brand"><div class="brand-badge">B</div>Box<span>wala</span></a>-->
+            <a href="index.html" class="brand">
+                <img src="images/boxwala-logo.png" alt="Boxwala - Corrugated Box Manufacturer" class="brand-logo" />
+
+            </a>
+            <button class="menu-toggle" aria-label="Menu">☰</button>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="director.html">Director's Desk</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html" class="nav-cta active">Get a Quote</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>Request a Custom Quote</h1>
+            <p>Submitting the form formats your inquiry and opens WhatsApp directly—or tap the WhatsApp button for instant chat.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container two-col">
+            <div class="info-card">
+                <h3 style="margin-bottom:18px; color:var(--blue-dark);">Send Your Requirement</h3>
+                <form id="quoteForm" class="form-grid">
+                    <div class="form-group"><label for="name">Full Name / Company Name</label><input type="text" id="name" required placeholder="e.g., Rahul Sharma / ABC Foods" /></div>
+                    <div class="form-group"><label for="phone">Phone / WhatsApp Number</label><input type="tel" id="phone" required placeholder="+91 98XXXXXXXX" /></div>
+                    <div class="form-group">
+                        <label for="product">Product Category</label>
+                        <select id="product">
+                            <option>Corrugated / Shipping Cartons</option>
+                            <option>Die-Cut Boxes</option>
+                            <option>7-Ply Heavy-Duty Boxes</option>
+                            <option>Duplex Multicolour / Mono Cartons</option>
+                            <option>Pizza / Shoe / File Storage Boxes</option>
+                            <option>Corrugated Rolls / Sheets / Separators</option>
+                        </select>
+                    </div>
+                    <div class="form-group"><label for="details">Dimensions (L × W × H), Ply & Quantity</label><textarea id="details" rows="4" required placeholder="Example: 12x10x8 inches, 5-ply, 1000 qty, 1-color logo print"></textarea></div>
+                    <button type="submit" class="btn btn-primary">Send & Open WhatsApp Inquiry</button>
+                    <p id="formStatus" class="form-status">Inquiry prepared! Opening WhatsApp…</p>
+                </form>
+            </div>
+            <div class="info-card">
+                <h3 style="color:var(--blue-dark);">Direct Contact</h3>
+                <ul class="info-list">
+                    <li><strong>Sales Email:-</strong><span>sales@boxwala.co.in</span></li>
+                    <li><strong>Business Hours:-</strong><span>Monday – Saturday, 9:00 AM – 7:00 PM</span></li>
+                    <li><strong>Instant Desk:-</strong><span><a class="link-btn orange wa-inquiry" data-product="Direct Quote Desk">Open WhatsApp Chat →</a></span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container"><div class="footer-bottom">© 2026 Boxwala Packaging. All rights reserved.</div></div>
+    </footer>
+
+    <a class="whatsapp-float" aria-label="Chat on WhatsApp for Inquiry" title="Inquire on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C8.82 3 3 8.82 3 16c0 2.3.6 4.56 1.74 6.55L3 29l6.65-1.71A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm7.56 18.42c-.32.9-1.85 1.72-2.58 1.83-.69.1-1.56.14-2.52-.16-.58-.18-1.33-.43-2.29-.84-4.03-1.74-6.66-5.8-6.86-6.07-.2-.27-1.64-2.18-1.64-4.16s1.04-2.95 1.4-3.35c.37-.4.8-.5 1.07-.5.27 0 .54 0 .77.01.25.01.58-.09.91.69.34.8 1.14 2.78 1.24 2.98.1.2.17.44.03.71-.13.27-.2.44-.4.68-.2.24-.42.53-.6.71-.2.2-.41.42-.18.82.24.4 1.06 1.75 2.28 2.83 1.57 1.4 2.89 1.83 3.3 2.04.4.2.64.17.88-.1.24-.27 1.01-1.18 1.28-1.58.27-.4.54-.34.91-.2.37.13 2.35 1.11 2.75 1.31.4.2.67.3.77.47.1.17.1.98-.22 1.88z" /></svg></a>
+    <script src="script.js"></script>
+</body>
+</html>
