@@ -21,36 +21,35 @@ document.addEventListener("DOMContentLoaded", () => {
     menuBtn.addEventListener("click", () => navLinks.classList.toggle("open"));
   }
 
-  // Hero slider
-  const slider = document.querySelector(".hero-slider");
+  // New homepage hero slider
+  const slider = document.querySelector(".hero-v2");
   if (slider) {
-    const slides = slider.querySelectorAll(".slide");
-    const dots = slider.querySelectorAll(".dot");
-    const prevBtn = slider.querySelector(".slider-arrow.prev");
-    const nextBtn = slider.querySelector(".slider-arrow.next");
-    const progress = slider.querySelector(".slider-progress");
-    const intervalMs = 5000;
-    let current = 0, elapsed = 0, paused = false;
-
-    const showSlide = (idx) => {
-      current = (idx + slides.length) % slides.length;
-      slides.forEach((s, i) => s.classList.toggle("active", i === current));
-      dots.forEach((d, i) => d.classList.toggle("active", i === current));
-      elapsed = 0;
-      if (progress) progress.style.width = "0%";
+    const slides = Array.from(slider.querySelectorAll(".hero-slide"));
+    const dots = Array.from(slider.querySelectorAll(".hero-dot"));
+    const prevBtn = slider.querySelector(".hero-prev");
+    const nextBtn = slider.querySelector(".hero-next");
+    const currentLabel = slider.querySelector(".hero-current");
+    let current = 0;
+    let timer;
+    const showSlide = (index) => {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((slide, i) => slide.classList.toggle("active", i === current));
+      dots.forEach((dot, i) => dot.classList.toggle("active", i === current));
+      if (currentLabel) currentLabel.textContent = String(current + 1).padStart(2, "0");
     };
-    prevBtn?.addEventListener("click", () => showSlide(current - 1));
-    nextBtn?.addEventListener("click", () => showSlide(current + 1));
-    dots.forEach((dot, i) => dot.addEventListener("click", () => showSlide(i)));
-    slider.addEventListener("mouseenter", () => (paused = true));
-    slider.addEventListener("mouseleave", () => (paused = false));
-
-    setInterval(() => {
-      if (paused) return;
-      elapsed += 100;
-      if (progress) progress.style.width = `${Math.min((elapsed / intervalMs) * 100, 100)}%`;
-      if (elapsed >= intervalMs) showSlide(current + 1);
-    }, 100);
+    const restart = () => {
+      clearInterval(timer);
+      timer = setInterval(() => showSlide(current + 1), 5600);
+    };
+    prevBtn?.addEventListener("click", () => { showSlide(current - 1); restart(); });
+    nextBtn?.addEventListener("click", () => { showSlide(current + 1); restart(); });
+    dots.forEach((dot, i) => dot.addEventListener("click", () => { showSlide(i); restart(); }));
+    slider.addEventListener("mouseenter", () => clearInterval(timer));
+    slider.addEventListener("mouseleave", restart);
+    slider.addEventListener("focusin", () => clearInterval(timer));
+    slider.addEventListener("focusout", restart);
+    showSlide(0);
+    restart();
   }
 
   // Catalog filter, search, sort
@@ -178,7 +177,96 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   }
+(() => {
+  const modal = document.getElementById("ny2027-modal");
+  const canvas = document.getElementById("ny2027-snow");
+  const closeBtn = document.getElementById("ny2027-close");
+  const ctaBtn = document.getElementById("ny2027-cta");
 
+  if (!modal || !canvas) return;
+
+  const ctx = canvas.getContext("2d");
+  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let flakes = [];
+  let rafId = null;
+
+  function resizeCanvas() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.floor(window.innerWidth * dpr);
+    canvas.height = Math.floor(window.innerHeight * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+
+  function createFlakes() {
+    const count = Math.min(120, Math.max(40, Math.floor(window.innerWidth / 12)));
+    flakes = Array.from({ length: count }, () => ({
+      x: Math.random() * window.innerWidth,
+      y: Math.random() * window.innerHeight,
+      r: 1.5 + Math.random() * 3,
+      speedY: 0.7 + Math.random() * 1.6,
+      drift: (Math.random() - 0.5) * 0.8,
+      phase: Math.random() * Math.PI * 2,
+      alpha: 0.45 + Math.random() * 0.55,
+    }));
+  }
+
+  function drawSnow() {
+    ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+    for (const f of flakes) {
+      f.phase += 0.02;
+      f.y += f.speedY;
+      f.x += f.drift + Math.sin(f.phase) * 0.35;
+
+      if (f.y > window.innerHeight + 10) {
+        f.y = -10;
+        f.x = Math.random() * window.innerWidth;
+      }
+      if (f.x > window.innerWidth + 10) f.x = -10;
+      if (f.x < -10) f.x = window.innerWidth + 10;
+
+      ctx.beginPath();
+      ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(255, 255, 255, ${f.alpha})`;
+      ctx.fill();
+    }
+    rafId = requestAnimationFrame(drawSnow);
+  }
+
+  function openModal() {
+    modal.hidden = false;
+    requestAnimationFrame(() => modal.classList.add("is-open"));
+    if (!prefersReducedMotion && ctx) {
+      resizeCanvas();
+      createFlakes();
+      drawSnow();
+    }
+  }
+
+  function closeModal() {
+    modal.classList.remove("is-open");
+    if (rafId) cancelAnimationFrame(rafId);
+    window.setTimeout(() => {
+      modal.hidden = true;
+    }, 250);
+  }
+
+  closeBtn?.addEventListener("click", closeModal);
+  ctaBtn?.addEventListener("click", closeModal);
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeModal();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !modal.hidden) closeModal();
+  });
+  window.addEventListener("resize", () => {
+    if (!modal.hidden && !prefersReducedMotion) resizeCanvas();
+  });
+
+  window.addEventListener("DOMContentLoaded", () => {
+    // Optional: gate with sessionStorage if you only want it once per tab session
+    window.setTimeout(openModal, 350);
+  });
+})();
   // Quote form -> WhatsApp
   const form = document.getElementById("quoteForm");
   if (form) {

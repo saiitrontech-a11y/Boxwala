@@ -83,7 +83,21 @@
   </style>
 </head>
 <body>
-    
+    <!-- Happy New Year 2027 Modal -->
+<div id="ny2027-modal" class="ny2027-backdrop" role="dialog" aria-modal="true" aria-labelledby="ny2027-title" hidden>
+  <canvas id="ny2027-snow" class="ny2027-snow-canvas" aria-hidden="true"></canvas>
+  <div class="ny2027-card">
+    <button type="button" class="ny2027-close" id="ny2027-close" aria-label="Close greeting">&times;</button>
+    <p class="ny2027-badge">Boxwala Packaging</p>
+    <h2 id="ny2027-title">Happy New Year 2027!</h2>
+    <p class="ny2027-copy">
+      Thank you for building with us. Wishing your team smooth dispatches, strong growth, and a prosperous year ahead.
+    </p>
+    <div class="ny2027-actions">
+      <button type="button" class="ny2027-btn" id="ny2027-cta">Continue to Site</button>
+    </div>
+  </div>
+</div>
 
     <!-- Hero Slider (Boxwaale-style value-first slides) -->
     <!-- Top Utility & Pill Nav (Boxwaale-style) -->
@@ -115,113 +129,77 @@
         </div>
     </header>
 
-    <!-- Hero Slider (Boxwaale Editorial Layout) -->
-    <section class="hero-slider bw-hero">
-        <div class="slide active">
-            <img src="images/corrugated-boxes.jpg" alt="Custom Corrugated Packaging Boxes" class="slide-bg" />
-            <div class="slide-overlay bw-overlay"></div>
-            <div class="container slide-content bw-content">
-                <span class="bw-kicker">— PACKAGING · SINCE 1997</span>
-                <h1>Great Packaging<br />Starts Here</h1>
-                <p>Custom corrugated boxes for shipping, storage, and standout product presentation.</p>
-                <div class="btn-group">
-                    <a href="products.html" class="btn bw-btn-light">Shop All Boxes →</a>
-                    <a href="contact.html" class="btn bw-btn-ghost">Request a quote ↗</a>
+    <!-- New Boxwala hero slider -->
+    <section class="hero-slider hero-v2" aria-label="Boxwala packaging highlights">
+        <div class="hero-slide active">
+            <img class="hero-photo" src="images/boxwala-hero-premium.png" alt="Premium corrugated packaging boxes and sheets in a modern warehouse" />
+            <div class="hero-shade"></div>
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <span class="hero-eyebrow"><span></span> BOXWALA · CORRUGATED PACKAGING</span>
+                    <h1>Packaging that<br /><em>protects</em> your progress.</h1>
+                    <p>Strong, dependable corrugated boxes and custom packaging made to move your business forward.</p>
+                    <div class="hero-actions">
+                        <a href="products.html" class="hero-primary">Explore our products <span>↗</span></a>
+                        <a href="contact.html" class="hero-secondary">Get a quotation</a>
+                    </div>
+                    <div class="hero-proof"><span>3–7 ply options</span><b>·</b><span>Custom sizes</span><b>·</b><span>Bulk orders</span></div>
                 </div>
+                <div class="hero-side-note"><strong>01</strong><span>Reliable<br />by design</span></div>
             </div>
         </div>
 
-        <div class="slide">
-            <img src="images/corrugated-7ply.jpg" alt="7-Ply Heavy Duty Cartons" class="slide-bg" />
-            <div class="slide-overlay bw-overlay"></div>
-            <div class="container slide-content bw-content">
-                <span class="bw-kicker">— 3, 5 & 7-PLY · EXPORT GRADE</span>
-                <h1>Built to Hold<br />Every Load</h1>
-                <p>High-burst corrugated cartons, flute layers, and separator sheets engineered for dispatch.</p>
-                <div class="btn-group">
-                    <a href="products.html" class="btn bw-btn-light">View Heavy-Duty →</a>
-                    <a class="btn bw-btn-ghost wa-inquiry" data-product="7-Ply Heavy Duty Boxes">WhatsApp Desk ↗</a>
+        <div class="hero-slide">
+            <img class="hero-photo" src="images/corrugated-7ply.jpg" alt="Heavy duty multi-layer corrugated board for industrial packaging" />
+            <div class="hero-shade hero-shade-deep"></div>
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <span class="hero-eyebrow"><span></span> HEAVY-DUTY PROTECTION</span>
+                    <h1>Strength for<br /><em>every shipment.</em></h1>
+                    <p>From everyday dispatch to demanding industrial loads, choose corrugated protection built for the journey.</p>
+                    <div class="hero-actions">
+                        <a href="products.html" class="hero-primary">Discover heavy-duty boxes <span>↗</span></a>
+                        <a class="hero-secondary wa-inquiry" data-product="Heavy Duty Corrugated Boxes">Talk to our team</a>
+                    </div>
+                    <div class="hero-proof"><span>3 ply</span><b>·</b><span>5 ply</span><b>·</b><span>7 ply</span></div>
                 </div>
+                <div class="hero-side-note"><strong>02</strong><span>Made for<br />the long haul</span></div>
             </div>
         </div>
 
-        <div class="slide">
-            <img src="images/duplex-multicolour-boxes.jpg" alt="Custom Printed Retail Boxes" class="slide-bg" />
-            <div class="slide-overlay bw-overlay"></div>
-            <div class="container slide-content bw-content">
-                <span class="bw-kicker">— DUPLEX & MONO CARTONS</span>
-                <h1>Unboxing That<br />Defines Your Brand</h1>
-                <p>Offset and flexo printed cartons, die-cut mailers, and branded wrapping rolls.</p>
-                <div class="btn-group">
-                    <a href="#price-calculator" class="btn bw-btn-light">Estimate Price →</a>
-                    <a href="director.html" class="btn bw-btn-ghost">Director's Desk ↗</a>
+        <div class="hero-slide">
+            <img class="hero-photo" src="images/duplex-multicolour-boxes.jpg" alt="Custom printed colourful retail and mono carton packaging" />
+            <div class="hero-shade hero-shade-warm"></div>
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <span class="hero-eyebrow"><span></span> CUSTOM PRINTED PACKAGING</span>
+                    <h1>Make your brand<br /><em>stand out.</em></h1>
+                    <p>Give every product a confident first impression with custom printed cartons and presentation-ready packaging.</p>
+                    <div class="hero-actions">
+                        <a href="products.html" class="hero-primary">View printed packaging <span>↗</span></a>
+                        <a href="contact.html" class="hero-secondary">Request a quote</a>
+                    </div>
+                    <div class="hero-proof"><span>Custom print</span><b>·</b><span>Retail cartons</span><b>·</b><span>Brand-ready</span></div>
                 </div>
+                <div class="hero-side-note"><strong>03</strong><span>Your brand<br />in every detail</span></div>
             </div>
         </div>
 
-        <a href="contact.html" class="side-enquiry-tab">Enquiry</a>
-
-        <button class="slider-arrow prev" aria-label="Previous slide">‹</button>
-        <button class="slider-arrow next" aria-label="Next slide">›</button>
-        <div class="slider-dots">
-            <button class="dot active" aria-label="Slide 1"></button>
-            <button class="dot" aria-label="Slide 2"></button>
-            <button class="dot" aria-label="Slide 3"></button>
+        <div class="hero-bottom">
+            <div class="hero-counter"><span class="hero-current">01</span><span class="hero-counter-line"></span><span>03</span></div>
+            <div class="hero-dots" aria-label="Choose a slide">
+                <button class="hero-dot active" aria-label="Slide 1"></button>
+                <button class="hero-dot" aria-label="Slide 2"></button>
+                <button class="hero-dot" aria-label="Slide 3"></button>
+            </div>
+            <div class="hero-controls">
+                <button class="hero-prev" aria-label="Previous slide">←</button>
+                <button class="hero-next" aria-label="Next slide">→</button>
+            </div>
         </div>
-        <div class="slider-progress"></div>
+        <a href="contact.html" class="hero-enquiry">Enquire now <span>↗</span></a>
     </section>
-    <!--<section class="hero-slider">
-      <div class="slide active">
-        <img src="images/corrugated-boxes.jpg" alt="Custom Corrugated Packaging Boxes" class="slide-bg" />
-        <div class="slide-overlay"></div>
-        <div class="container slide-content">
-          <span class="eyebrow">Custom Corrugated & B2B Supply</span>
-          <h1>Great Packaging Starts Here</h1>
-          <p>Custom corrugated boxes for shipping, storage, and standout product presentation—built to fit your dimensions and dispatch schedule.</p>
-          <div class="btn-group">
-            <a href="products.html" class="btn btn-primary">Shop All Boxes</a>
-            <a href="#price-calculator" class="btn btn-outline">Estimate Price</a>
-          </div>
-        </div>
-      </div>
 
-      <div class="slide">
-        <img src="images/die-cut-boxes.jpg" alt="Die-Cut Mailer Boxes" class="slide-bg" />
-        <div class="slide-overlay"></div>
-        <div class="container slide-content">
-          <span class="eyebrow">E-Commerce & D2C Dispatch</span>
-          <h1>Your Product. The Right Fit.</h1>
-          <p>Self-locking mailer boxes, 3-ply and 5-ply cartons, and clean internal cushioning for everyday order fulfillment.</p>
-          <div class="btn-group">
-            <a href="products.html" class="btn btn-blue">Explore Mailers</a>
-            <a class="btn btn-wa wa-inquiry" data-product="E-Commerce Mailer Boxes">WhatsApp Inquiry</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="slide">
-        <img src="images/duplex-multicolour-boxes.jpg" alt="Custom Printed Retail Boxes" class="slide-bg" />
-        <div class="slide-overlay"></div>
-        <div class="container slide-content">
-          <span class="eyebrow">Brand & Unboxing Experience</span>
-          <h1>Make Your First Impression Count</h1>
-          <p>Duplex multicolour boxes, mono cartons, and branded wrapping rolls with crisp offset and flexo printing.</p>
-          <div class="btn-group">
-            <a href="contact.html" class="btn btn-primary">Request a Quote</a>
-            <a href="director.html" class="btn btn-outline">Director's Desk</a>
-          </div>
-        </div>
-      </div>
-
-      <button class="slider-arrow prev" aria-label="Previous slide">‹</button>
-      <button class="slider-arrow next" aria-label="Next slide">›</button>
-      <div class="slider-dots">
-        <button class="dot active" aria-label="Slide 1"></button>
-        <button class="dot" aria-label="Slide 2"></button>
-        <button class="dot" aria-label="Slide 3"></button>
-      </div>
-      <div class="slider-progress"></div>
-    </section>-->
     <!-- 4-Pillar Trust Strip -->
     <section class="stats-bar">
         <div class="container stats-grid">
