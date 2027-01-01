@@ -67,7 +67,7 @@ a { text-decoration: none; color: inherit; }
 }
 .nav-links { display: flex; align-items: center; gap: 22px; }
     .nav-links a {
-        color: var(--text);
+        color: #fff;
         font-weight: 500;
         font-size: 0.93rem;
         position: relative;
@@ -79,11 +79,11 @@ a { text-decoration: none; color: inherit; }
   background: linear-gradient(135deg, var(--orange), var(--orange-hover));
   color: #fff !important; padding: 10px 18px; border-radius: 10px; font-weight: 600;
 }
-.menu-toggle { display: none; background: none; border: none; color: #fff; font-size: 1.6rem; cursor: pointer; }
+.menu-toggle { display: none; background: none; border: none; color: #ff6b00; font-size: 1.6rem; cursor: pointer; }
 
 .boxwaale-nav { background: #ffffff; border-bottom: 1px solid var(--border); }
 .boxwaale-nav .brand { color: var(--blue-dark); }
-.boxwaale-nav .nav-links a { color: var(--text); font-weight: 600; }
+.boxwaale-nav .nav-links a { color: #fff; font-weight: 600; }
     .boxwaale-nav .nav-pill {
         background: #FFC067;
         color: var(--orange-hover);
